@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="DARK-DEFENDER: herramientas de apoyo para la seguridad de tu PC Windows.">
+  <title>DARK-DEFENDER | Seguridad para Windows</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #080d18;
+      color: #edf2ff;
+      line-height: 1.6;
+    }
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #202b40;
+    }
+    .logo { font-size: 23px; font-weight: 900; color: #45e6a3; }
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+    nav a:hover { color: #45e6a3; }
+    .hero {
+      text-align: center;
+      padding: 100px 20px 85px;
+      background: radial-gradient(ellipse at top, #153b43, #080d18 65%);
+    }
+    .tag {
+      display: inline-block;
+      color: #45e6a3;
+      border: 1px solid #287d65;
+      border-radius: 30px;
+      padding: 6px 15px;
+      font-size: 13px;
+      margin-bottom: 22px;
+    }
+    h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.1; }
+    h1 span { color: #45e6a3; }
+    .hero p {
+      max-width: 650px;
+      margin: 22px auto;
+      color: #aab8ca;
+      font-size: 18px;
+    }
+    .button {
+      display: inline-block;
+      background: #45e6a3;
+      color: #07140f;
+      padding: 13px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      margin: 10px 5px;
+    }
+    .button.secondary {
+      background: transparent;
+      color: #edf2ff;
+      border: 1px solid #52647a;
+    }
+    section { padding: 65px 8%; }
+    h2 { font-size: 30px; margin-bottom: 15px; }
+    .intro { color: #aab8ca; margin-bottom: 28px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #111b2b;
+      border: 1px solid #26354b;
+      border-radius: 13px;
+      padding: 24px;
+    }
+    .card h3 { color: #45e6a3; margin-bottom: 10px; }
+    .card p, li { color: #b7c4d5; }
+    ul { padding-left: 22px; }
+    .download {
+      text-align: center;
+      background: #101c2a;
+      border-top: 1px solid #26354b;
+      border-bottom: 1px solid #26354b;
+    }
+    .notice {
+      max-width: 760px;
+      margin: 25px auto 0;
+      color: #aab8ca;
+      font-size: 13px;
+    }
+    footer {
+      text-align: center;
+      padding: 28px;
+      color: #8292a8;
+      font-size: 13px;
+    }
+    @media(max-width: 650px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 7px; }
+      section { padding: 48px 6%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">⬡ DARK-DEFENDER</div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#tutorial">Tutorial</a>
+      <a href="#descargas">Descargas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="tag">PROYECTO DE SEGURIDAD PARA WINDOWS</div>
+      <h1>Tu seguridad.<br><span>Tu control.</span></h1>
+      <p>
+        DARK-DEFENDER es una herramienta de apoyo para revisar
+        archivos y mejorar la seguridad de tu ordenador Windows.
+      </p>
+      <a class="button" href="#descargas">Descubrir descargas</a>
+      <a class="button secondary" href="#funciones">Conocer el proyecto</a>
+    </section>
+
+    <section id="funciones">
+      <h2>¿Qué ofrece DARK-DEFENDER?</h2>
+      <p class="intro">Un proyecto pensado para facilitar las tareas de seguridad.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>🔍 Análisis</h3>
+          <p>Herramientas de apoyo para revisar archivos sospechosos.</p>
+        </article>
+        <article class="card">
+          <h3>🛡️ Protección</h3>
+          <p>Complementa las medidas de seguridad de Windows. No sustituye a Microsoft Defender.</p>
+        </article>
+        <article class="card">
+          <h3>🌐 Comprobaciones</h3>
+          <p>Consulta herramientas externas para obtener información sobre posibles amenazas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tutorial">
+      <h2>Cómo empezar</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>1. Descarga</h3>
+          <p>Obtén el instalador desde la sección oficial de descargas.</p>
+        </article>
+        <article class="card">
+          <h3>2. Comprueba</h3>
+          <p>Analiza el archivo descargado con Microsoft Defender antes de ejecutarlo.</p>
+        </article>
+        <article class="card">
+          <h3>3. Utiliza</h3>
+          <p>Sigue las instrucciones incluidas con la aplicación.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="download" id="descargas">
+      <h2>Descargas oficiales</h2>
+      <p class="intro">DARK-DEFENDER para Windows</p>
+      <p>La descarga estará disponible cuando publiquemos y verifiquemos el instalador.</p>
+      <p class="notice">
+        Descarga únicamente archivos publicados en esta página.
+        Comprueba siempre su procedencia y analiza los ejecutables
+        antes de abrirlos.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    DARK-DEFENDER · Proyecto independiente · 2026<br>
+    No está afiliado a Microsoft. No garantiza la detección de todas las amenazas.
+  </footer>
+</body>
+</html>
